@@ -1,0 +1,20 @@
+Campo,Informação registrada
+Identificação na consolidação,IA 1
+Arquivo de origem,"Prompt&Resposta3.pdf, 15 páginas"
+Ferramenta e fornecedor,"Claude, da Anthropic"
+Modelo,Sonnet 5.5
+Nível de esforço,Médio
+Data da avaliação,Não informado
+Plataforma observada,Há referência explícita ao botão de voltar do Android.
+Material analisado,"27 capturas de tela, divididas em dois lotes de 20 e 7 imagens, e duas gravações, de 1min57s e 3min48s."
+Tratamento das gravações,"Extração de frames a cada 3 segundos e inspeção a cada 0,5 segundo em dois trechos, para verificar uma exclusão e a entrada de um anúncio."
+Instrução recebida,"Avaliar o MagicGirl pelas dez heurísticas de Nielsen, fundamentar os achados em prints ou momentos dos vídeos, atribuir severidade, registrar limitações e propor recomendações. O prompt menciona dez cenários, mas enumera sete. A resposta registra que foram avaliados os sete listados."
+Escopo,"Registro diário, consulta e modificação de registro, informações do ciclo, lembretes, privacidade e acesso, recursos sociais e ajuda."
+Escala,"0 a 4: sem problema, cosmético, menor, grave e catastrófico."
+Organização da resposta,"Avaliação por heurística, problemas identificados por códigos como H1-P1, simulação dos sete cenários, tabela de vereditos, lista de prioridades e conclusão."
+Quantidade na fonte,52 itens numerados por heurística. O prompt solicitava repetir um problema em todas as heurísticas aplicáveis. Alguns itens também têm verificação limitada.
+Uso na consolidação,"41 linhas na padronização inicial. Duas observações da IA 1 também foram recuperadas nas linhas IA-49 e IA-50, quando esses temas apareceram como problemas classificados pela IA 2."
+Vereditos,"As dez heurísticas receberam Atende parcialmente. Em H9, a resposta registra evidência limitada."
+Maior severidade,"4, atribuída à presença de publicidade de trading e prêmios e aos riscos associados ao público presumido do aplicativo."
+Limitações declaradas,"Avisos breves podem ter escapado da amostragem. Não foi possível avaliar integralmente o registro de sangramento em ação, o chat após login, a busca no FAQ, o envio em Ajuda, a reprodução de vídeo educativo e os estados de falha de login ou falta de conexão."
+Fonte,"Prompt&Resposta3.pdf, especialmente pp. 1–3 e 13–15"

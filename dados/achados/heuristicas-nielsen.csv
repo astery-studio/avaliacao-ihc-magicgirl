@@ -1,0 +1,11 @@
+Heurística,O que será observado
+1. Visibilidade do estado do sistema,O app informa quando um registro foi salvo?
+2. Correspondência com o mundo real,Os termos utilizados são compreensíveis para o público?
+3. Controle e liberdade do usuário,"É possível cancelar, voltar, editar ou excluir ações?"
+4. Consistência e padrões,Ícones e ações semelhantes funcionam de maneira consistente?
+5. Prevenção de erros,O sistema tenta evitar ações acidentais?
+6. Reconhecimento em vez de memorização,Opções importantes estão visíveis quando necessárias?
+7. Flexibilidade e eficiência,Tarefas frequentes podem ser realizadas de maneira eficiente?
+8. Design estético e minimalista,A interface evita informações desnecessárias ou excessivas?
+9. Recuperação de erros,Mensagens de erro explicam o problema e como resolvê-lo?
+10. Ajuda e documentação,"FAQ, ajuda e tutoriais são fáceis de encontrar e compreender?"

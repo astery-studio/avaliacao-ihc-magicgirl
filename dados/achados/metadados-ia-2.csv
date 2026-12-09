@@ -1,0 +1,21 @@
+Campo,Informação registrada
+Identificação na consolidação,IA 2
+Arquivo de origem,"Avaliacao heuristica MagicGirl.pdf, 33 páginas"
+Ferramenta e fornecedor,"Claude, da Anthropic"
+Modelo,Não informado
+Nível de esforço,Não informado
+Data indicada no relatório,8 de dezembro de 2026
+Plataforma observada,"iPhone, iOS, com interface em português."
+Material analisado,"14 capturas de tela, identificadas no intervalo IMG_4306 a IMG_4322, e uma gravação de 39 segundos. A planilha Rastreamento Problemas, com os sete cenários, também acompanhou o pedido."
+Tratamento da gravação,"O relatório declara análise quadro a quadro, referências por minuto e segundo e organização das evidências em 20 figuras anotadas, identificadas de F1 a F20."
+Instrução recebida,"Realizar avaliação pelas dez heurísticas de Nielsen a partir dos prints e da gravação. Para cada heurística, apresentar veredito, evidências, pontos positivos, problemas, impactos, severidades e recomendações. O pedido também solicitou um PDF detalhado."
+Escopo,"Os mesmos sete cenários usados na planilha: registro diário, consulta e modificação, informações do ciclo, lembretes, privacidade e acesso, recursos sociais e ajuda. A cobertura de cada cenário dependeu do que aparecia na gravação e nas capturas."
+Escala,"0 a 4: sem problema, cosmético, menor, grave e catastrófico. O documento informa que considerou frequência, impacto e persistência na atribuição da nota."
+Organização da resposta,"Resumo executivo, escopo e método, cronologia da gravação, avaliação por heurística, cartões de problemas, rastreamento por cenário, priorização e apêndice de evidências."
+Quantidade na fonte,"25 problemas, identificados de P01 a P25."
+Distribuição das severidades,"4 cosméticos, 17 menores, 3 graves e 1 catastrófico."
+Uso na consolidação,"Os 25 códigos foram representados. A inclusão da segunda resposta acrescentou 10 linhas, de IA-42 a IA-51. Um cartão pode aparecer em mais de uma linha quando reúne problemas de naturezas diferentes."
+Vereditos,"3 heurísticas violadas: H4, Consistência e padrões; H5, Prevenção de erros; H8, Estética e design minimalista. As outras 7 receberam Atende parcialmente."
+Maior severidade,"4, atribuída ao P13. Após um único registro, a interface exibiu “Pouca chance de engravidar” no rodapé, enquanto a explicação sobre o uso de médias gerais aparecia em outra tela."
+Limitações declaradas,"Cobertura restrita ao iOS. Não foram exercitados FAQ, Código de acesso, Temas, Moedas, RoboGirl, categorias de registro além de Sangramento, envio do formulário de Ajuda, login e backup completos ou toque na lixeira. Nenhuma mensagem de erro foi provocada. As capturas e a gravação foram feitas em momentos diferentes."
+Fonte,"Avaliacao heuristica MagicGirl.pdf, especialmente pp. 1–5 e 26–33"
